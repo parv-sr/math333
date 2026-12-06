@@ -1,0 +1,26 @@
+name = "math333"
+version = "0.1.0"
+description = "A lightweight Python library for numerical methods."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+authors = [
+    { name = "Parv Sharma" }
+]
+
+keywords = [
+    "numerical-methods",
+    "numerical-analysis",
+    "interpolation",
+    "root-finding",
+    "differentiation"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics"
+]
