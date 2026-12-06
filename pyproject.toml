@@ -1,3 +1,4 @@
+[project]
 name = "math333"
 version = "0.1.0"
 description = "A lightweight Python library for numerical methods."
