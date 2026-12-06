@@ -3,11 +3,17 @@ name = "math333"
 version = "0.1.0"
 description = "A lightweight Python library for numerical methods."
 readme = "README.md"
+requires-python = ">=3.13"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 
 authors = [
     { name = "Parv Sharma" }
+]
+
+dependencies = [
+    "numpy>=2.5.5",
+    "matplotlib>=3.11.2"
 ]
 
 keywords = [
@@ -30,3 +36,12 @@ classifiers = [
 Homepage = "https://github.com/parv-sr/math333"
 Repository = "https://github.com/parv-sr/math333"
 Issues = "https://github.com/parv-sr/math333/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0"
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14"]
+build-backend = "uv_build"
